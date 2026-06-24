@@ -1,0 +1,6 @@
+path: /content/dataset
+train: images/train
+val: images/val
+
+nc: 4
+names: ['stop', 'pedestrian', 'rail', 'blocked']

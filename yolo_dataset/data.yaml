@@ -1,0 +1,7 @@
+names:
+  0: stop
+  1: pedestrian
+  2: rail
+  3: blocked
+path: .
+train: train.txt
